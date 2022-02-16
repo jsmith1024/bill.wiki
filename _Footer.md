@@ -1,1 +1,1 @@
-Bill: The Pragmatic language
+Bill: The Pragmatic Language
