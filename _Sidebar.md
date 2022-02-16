@@ -1,1 +1,0 @@
-https://github.com/jsmith1024/bill/blob/main/dox/Bill_logo.png
