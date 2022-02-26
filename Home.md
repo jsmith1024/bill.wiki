@@ -1,4 +1,4 @@
-# Welcome to the Bill wiki!
+# Welcome to the Bill Wiki!
 
 We have started laying the foundation of a new and exciting language!
 
